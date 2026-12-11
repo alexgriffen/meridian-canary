@@ -15,6 +15,6 @@
     "pino": "^9.3.0"
   },
   "devDependencies": {
-    "vitest": "^2.0.0"
+    "vitest": "^5.1.2"
   }
 }
