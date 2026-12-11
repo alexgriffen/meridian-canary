@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "@meridian/otel": "workspace:*",
-    "pino": "^9.3.0"
+    "pino": "^10.4.0"
   },
   "devDependencies": {
     "vitest": "^2.0.0"
